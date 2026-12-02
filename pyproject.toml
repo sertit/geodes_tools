@@ -1,0 +1,25 @@
+[project]
+name = "geodes-tools"
+version = "0.1.0"
+description = "Tutorial Jupyter notebooks for CNES GEODES-Tools using EOReader, EOSets, EODAG, and GeoUtils."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "contextily",
+    "eodag",
+    "eoreader[stac]>=0.23.0",
+    "eosets",
+    "geopandas",
+    "geoutils",
+    "ipykernel",
+    "matplotlib",
+    "nest-asyncio",
+    "rasterio",
+    "sertit[full]",
+]
+
+[dependency-groups]
+dev = [
+    "jupyterlab",
+]
